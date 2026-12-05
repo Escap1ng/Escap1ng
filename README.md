@@ -24,7 +24,7 @@ Log-first coding agent harness with a CLI and Windows desktop app: streaming tur
 
 <a href="https://github.com/Escap1ng?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-2-dark.svg"><img src="assets/sec-2-light.svg" alt="II · Also Building" width="100%" align="top"></picture></a>
 
-- **[mathmodel-studio](https://github.com/Escap1ng/mathmodel-studio)** — Local-first desktop agent for modeling contests: human-in-the-loop model selection, explanations, quality gates and scoring, plus figures, LaTeX/Word papers and de-AI checks. Electron + Python, bring your own model. `★ 7`
+- **[mathmodel-studio](https://github.com/Escap1ng/mathmodel-studio)** — Local-first desktop agent for modeling contests: human-in-the-loop model selection, explanations, quality gates and scoring, plus figures, LaTeX/Word papers and de-AI checks. Electron + Python, bring your own model. `★ 8`
 - **[Escaping-Notes](https://github.com/Escap1ng/Escaping-Notes)** — Personal blog and journal: articles, collections, updates, gallery, projects. `★ 5`
 - **[kaggle-store-sales-timesfm](https://github.com/Escap1ng/kaggle-store-sales-timesfm)** — Kaggle Store Sales forecasting: TimesFM-3 zero-shot + recursive LightGBM, log-space blend (public LB 0.38980). `★ 3`
 - **[deai-writing](https://github.com/Escap1ng/deai-writing)** — General-purpose de-AI writing skill: vocabulary-, structural-, and character-level gates with bilingual rules and regression checks. `★ 2`
