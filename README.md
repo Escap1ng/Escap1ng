@@ -10,7 +10,7 @@ Independent developer in Hangzhou. I build tooling for mathematical modeling con
 
 <a href="https://github.com/Escap1ng?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-1-dark.svg"><img src="assets/sec-1-light.svg" alt="I · Selected Work" width="100%" align="top"></picture></a>
 
-**[math-modeling-skill](https://github.com/Escap1ng/math-modeling-skill)** `★ 22`
+**[math-modeling-skill](https://github.com/Escap1ng/math-modeling-skill)** `★ 23`
 
 End-to-end AI skill for mathematical modeling contests: problem analysis, algorithm selection, implementation, paper polishing. PDF + Word delivery.
 
