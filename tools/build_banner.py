@@ -38,18 +38,18 @@ THEMES = {
 FITS = {"w": 720, "m": 460, "n": 290, "s": 236}
 
 SETS = {
-    "w": dict(margin=34, name_size=118, name_track=0.10, motto=25, caption=10.5,
-              cy=146, radii=(30, 56, 82, 100), detail=True,
-              gaps=(22, 18, 22, 18), air=(10, 22)),
-    "m": dict(margin=26, name_size=86, name_track=0.09, motto=21, caption=10,
-              cy=130, radii=(26, 48, 70, 86), detail=True,
-              gaps=(20, 16, 20, 17), air=(10, 20)),
-    "n": dict(margin=12, name_size=52, name_track=0.07, motto=19, caption=9,
-              cy=136, radii=(24, 45, 66, 80), detail=False,
-              gaps=(26, 20, 24, 22), air=(14, 22)),
-    "s": dict(margin=9, name_size=42, name_track=0.06, motto=17, caption=8.5,
-              cy=140, radii=(22, 42, 62, 76), detail=False,
-              gaps=(28, 21, 25, 23), air=(16, 20)),
+    "w": dict(margin=34, name_size=96, name_track=0.10, motto=20, caption=9.5,
+              cy=96, radii=(20, 36, 52, 64), detail=True,
+              gaps=(14, 14, 16, 14), air=(10, 14)),
+    "m": dict(margin=26, name_size=70, name_track=0.09, motto=18, caption=9,
+              cy=88, radii=(18, 32, 46, 56), detail=True,
+              gaps=(12, 12, 14, 12), air=(10, 12)),
+    "n": dict(margin=12, name_size=50, name_track=0.07, motto=17, caption=8.5,
+              cy=86, radii=(17, 32, 46, 58), detail=False,
+              gaps=(18, 12, 14, 12), air=(12, 14)),
+    "s": dict(margin=9, name_size=40, name_track=0.06, motto=16, caption=8,
+              cy=82, radii=(16, 30, 42, 52), detail=False,
+              gaps=(18, 12, 14, 12), air=(12, 12)),
 }
 
 BASE_CSS = (

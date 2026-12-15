@@ -329,13 +329,15 @@ class Column:
 
 
 def plate(title, settings, ground=None, rules="", css="", pad=(0, 0), airs=None, over="",
-          valign="middle"):
+          valign="middle", responsive=None):
     """The same column in each setting, in one fixed height (an <img> cannot
     change its height by media query): the tallest setting decides, the others
     share out the slack. `settings` maps "w"/"m"/"n"/"s" to a Column, or to
     (markup, height). `pad` is the room above and below at full air; `rules`
     sits under the type, `over` above it (grain, borders). `valign` places the
-    slack of a shorter setting below it instead of above and below."""
+    slack of a shorter setting below it instead of above and below. With
+    `responsive` (a design width), the plate is one drawing with a viewBox, so
+    the image scales with its container instead of switching settings."""
     airs = airs or {}
     done = {k: ("".join(v.b), v.y) if isinstance(v, Column) else v for k, v in settings.items()}
     need = {k: h + (pad[0] + pad[1]) * airs.get(k, 1.0) for k, (_, h) in done.items()}
@@ -349,9 +351,12 @@ def plate(title, settings, ground=None, rules="", css="", pad=(0, 0), airs=None,
     faces = "".join(F[k].face_css("".join(sorted(USED[k]))) for k in F if USED.get(k))
     USED.clear()
     bg = f'<rect width="100%" height="100%" fill="{ground}"/>' if ground else ""
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="{height}" '
+    dims = (f'width="{responsive}" height="{height}" viewBox="0 0 {responsive} {height}"'
+            if responsive else f'width="100%" height="{height}"')
+    fit = "" if responsive else CSS_FIT
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" {dims} '
             f'role="img" aria-label="{esc(title)}"><title>{esc(title)}</title>'
-            f'<style>{faces}{CSS_FIT}{css}</style>{bg}{rules}{"".join(body)}{over}</svg>')
+            f'<style>{faces}{fit}{css}</style>{bg}{rules}{"".join(body)}{over}</svg>')
 
 
 def img(src, alt):
