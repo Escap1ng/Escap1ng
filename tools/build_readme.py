@@ -55,8 +55,8 @@ WORKS = [
 # English one-liners for repositories likely to appear in Recent Projects; any
 # other repository falls back to the description from the GitHub API.
 BLURBS = {
-    "math-modeling-skills": "Modular AI skill pack for modeling contests: one entry point and nine "
-                            "on-demand sub-skills, split from math-modeling-skill (MIT).",
+    "mathmodel-skills": "Modular AI skill pack for modeling contests: one entry point and nine "
+                        "on-demand sub-skills, split from math-modeling-skill (MIT).",
     "mathmodel-studio": "Local-first desktop agent for modeling contests: human-in-the-loop "
                         "model selection, quality gates, scoring, figures and LaTeX/Word papers. "
                         "Electron + Python; bring your own model.",

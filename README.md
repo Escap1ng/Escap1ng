@@ -28,7 +28,7 @@ Log-first coding agent harness with a CLI and a Windows desktop app: streaming t
 
 <a id="recent-projects"></a><a href="https://github.com/Escap1ng?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-3-dark.svg?v=102a3a5cb5"><img src="assets/sec-3-light.svg?v=102a3a5cb5" alt="III · Recent Projects — The five most recently pushed repositories." width="100%" align="top"></picture></a>
 
-- **[math-modeling-skills](https://github.com/Escap1ng/math-modeling-skills)** · ★ 0 — Modular AI skill pack for modeling contests: one entry point and nine on-demand sub-skills, split from math-modeling-skill (MIT).
+- **[mathmodel-skills](https://github.com/Escap1ng/mathmodel-skills)** · ★ 1 — Modular AI skill pack for modeling contests: one entry point and nine on-demand sub-skills, split from math-modeling-skill (MIT).
 - **[mathmodel-studio](https://github.com/Escap1ng/mathmodel-studio)** · ★ 8 — Local-first desktop agent for modeling contests: human-in-the-loop model selection, quality gates, scoring, figures and LaTeX/Word papers. Electron + Python; bring your own model.
 - **[SatisfyRead](https://github.com/Escap1ng/SatisfyRead)** · ★ 2 — Local-first ebook reader with TTS narration over a portrait video feed: library and vertical stream, outlined subtitles, lite and full builds, optional yt-dlp component.
 - **[Escaping-Notes](https://github.com/Escap1ng/Escaping-Notes)** · ★ 5 — Personal blog and journal: articles, collections, updates, gallery and projects.
