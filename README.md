@@ -12,15 +12,15 @@ Independent developer in Hangzhou. I build tools for mathematical modeling conte
 
 **[math-modeling-skill](https://github.com/Escap1ng/math-modeling-skill)** · ★ 24
 
-End-to-end AI skill for mathematical modeling contests: problem analysis, algorithm selection, implementation and paper polishing, with PDF and Word delivery.
+End-to-end AI skill for mathematical modeling contests: an eight-stage loop from problem analysis to final paper, with a curated algorithm library and misuse guards, publication-grade figures, PDF and Word delivery, and a hundred-point self-assessment.
 
 **[VisualLaTeX](https://github.com/Escap1ng/VisualLaTeX)** · ★ 5
 
-Visual LaTeX editor with multi-file projects and click-to-edit formulas. Editing is fully offline, with PDF preview and export through a local Tectonic/XeLaTeX and Ghostscript service.
+Visual LaTeX editor with multi-file projects and click-to-edit formulas and references. Editing is fully offline; PDF preview and export use a loopback-only local service with Tectonic/XeLaTeX and Ghostscript.
 
 **[altiora-agent](https://github.com/Escap1ng/altiora-agent)** · ★ 2
 
-Log-first coding agent harness with a CLI and a Windows desktop app: streaming turns, tool calls, permission enforcement and resumable sessions over OpenAI-compatible models.
+A full agent at work on your machine: writes code, runs commands, researches primary sources and builds 3D models — with skills and MCP extensions, enforced permissions, rewindable checkpoints and unattended schedules. CLI and Windows desktop.
 
 <a id="the-ledger"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-2-dark.svg?v=5904e2a520"><img src="assets/sec-2-light.svg?v=5904e2a520" alt="II · The Ledger — Six months of work, counted." width="100%" align="top"></picture>
 

@@ -41,15 +41,17 @@ SECTIONS = [
 ]
 
 WORKS = [
-    ("math-modeling-skill", "End-to-end AI skill for mathematical modeling contests: problem "
-                            "analysis, algorithm selection, implementation and paper polishing, "
-                            "with PDF and Word delivery."),
-    ("VisualLaTeX", "Visual LaTeX editor with multi-file projects and click-to-edit formulas. "
-                    "Editing is fully offline, with PDF preview and export through a local "
-                    "Tectonic/XeLaTeX and Ghostscript service."),
-    ("altiora-agent", "Log-first coding agent harness with a CLI and a Windows desktop app: "
-                      "streaming turns, tool calls, permission enforcement and resumable "
-                      "sessions over OpenAI-compatible models."),
+    ("math-modeling-skill", "End-to-end AI skill for mathematical modeling contests: an eight-stage "
+                            "loop from problem analysis to final paper, with a curated algorithm "
+                            "library and misuse guards, publication-grade figures, PDF and Word "
+                            "delivery, and a hundred-point self-assessment."),
+    ("VisualLaTeX", "Visual LaTeX editor with multi-file projects and click-to-edit formulas and "
+                    "references. Editing is fully offline; PDF preview and export use a "
+                    "loopback-only local service with Tectonic/XeLaTeX and Ghostscript."),
+    ("altiora-agent", "A full agent at work on your machine: writes code, runs commands, "
+                      "researches primary sources and builds 3D models — with skills and MCP "
+                      "extensions, enforced permissions, rewindable checkpoints and unattended "
+                      "schedules. CLI and Windows desktop."),
 ]
 
 # English one-liners for repositories likely to appear in Recent Projects; any
